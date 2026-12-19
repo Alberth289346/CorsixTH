@@ -1,0 +1,44 @@
+
+========
+Input text: some random text
+Kind: nil
+
+========
+Input text: ---@class Something
+Kind: nil
+
+========
+Input text: ---@param x integer An x number.
+Kind: param
+Name: x
+Type: integer
+Comment: An x number.
+
+========
+Input text: ---@param oracles (Oracle[])
+Kind: param
+Name: oracles
+Type: (Oracle[])
+
+========
+Input text: ---@return Oracle the_oracle An oracle with much wisdom.
+Kind: return
+Name: the_oracle
+Type: Oracle
+Comment: An oracle with much wisdom.
+
+========
+Input text: ---@return ABC # An Abstract Base Class
+Kind: return
+Type: ABC
+Comment: An Abstract Base Class
+
+========
+Input text: ---@return fun(x: integer, y:{["p"]: true, string: userdata}): string
+Kind: return
+Type: fun(x: integer, y:{["p"]: true, string: userdata}): string
+
+========
+Input text: --- @param avail_rooms # Available rooms in the level.
+Line has an error: Bad type
+Kind: param
